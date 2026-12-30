@@ -1,0 +1,8 @@
+[project]
+name = "repair-desk"
+version = "0.1.0"
+description = "수리 조회 API 미니 과제"
+requires-python = ">=3.15"
+dependencies = [
+    "fastapi[standard]>=0.170.4",
+]
